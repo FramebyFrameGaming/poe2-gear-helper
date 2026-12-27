@@ -1,0 +1,613 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:02.740
+Is this ring better than the one you're wearing?
+
+2
+00:00:03.080 --> 00:00:05.918
+In Path of Exile 2, you ask that hundreds of
+
+3
+00:00:05.938 --> 00:00:08.840
+times, and it's easy to sell the wrong thing.
+
+4
+00:00:09.180 --> 00:00:11.746
+The Gear Helper is a small Windows program that
+
+5
+00:00:11.766 --> 00:00:14.222
+answers it for you, right on top of the game.
+
+6
+00:00:14.562 --> 00:00:17.424
+In this video I'll show you what it does, how to
+
+7
+00:00:17.444 --> 00:00:20.126
+read it, and how to set it up on your own PC.
+
+8
+00:00:20.466 --> 00:00:22.699
+And if you have Claude, I'll show you how
+
+9
+00:00:22.719 --> 00:00:24.842
+to shape it around your own characters.
+
+10
+00:00:25.932 --> 00:00:29.433
+If you've used Pawn in World of Warcraft, you'll know the idea.
+
+11
+00:00:29.773 --> 00:00:33.276
+Point at an item and press Ctrl+C on your keyboard.
+
+12
+00:00:33.616 --> 00:00:35.804
+On the left is what you're wearing. On
+
+13
+00:00:35.824 --> 00:00:38.129
+the right is the item you're looking at.
+
+14
+00:00:38.469 --> 00:00:42.436
+At the top, it tells you what to do with it, and reads that out loud too.
+
+15
+00:00:42.776 --> 00:00:44.883
+It works if you play on a controller as
+
+16
+00:00:44.903 --> 00:00:47.065
+well. Just keep a keyboard within reach.
+
+17
+00:00:48.155 --> 00:00:51.391
+Here's a real example. We're wearing a ring called
+
+18
+00:00:51.411 --> 00:00:54.713
+Damnation Hold, and looking at a Beryl Lazuli Ring.
+
+19
+00:00:55.053 --> 00:00:57.613
+The top line is the verdict, and how much
+
+20
+00:00:57.633 --> 00:01:00.319
+better or worse the item is for your build.
+
+21
+00:01:00.659 --> 00:01:04.211
+Green is everything you'd gain: just 37 mana.
+
+22
+00:01:04.551 --> 00:01:07.200
+Red is everything you'd lose: two big
+
+23
+00:01:07.220 --> 00:01:10.663
+resistances, some damage, and life on each kill.
+
+24
+00:01:11.003 --> 00:01:14.318
+Below that are your resistances after the swap.
+
+25
+00:01:14.338 --> 00:01:17.369
+Lightning would crash from 34 percent to 4.
+
+26
+00:01:17.709 --> 00:01:20.840
+Press More for the full stats side by side, and Less
+
+27
+00:01:20.860 --> 00:01:23.870
+to shrink it again. It remembers which you prefer.
+
+28
+00:01:24.960 --> 00:01:27.852
+Wear it means it's a clear upgrade.
+
+29
+00:01:28.192 --> 00:01:31.229
+Probably better means it wins on everything the
+
+30
+00:01:31.249 --> 00:01:34.612
+helper can score, but something needs your own eyes.
+
+31
+00:01:34.952 --> 00:01:38.725
+Worth upgrading is for weapons and armour. It's behind now,
+
+32
+00:01:38.745 --> 00:01:42.454
+but it would win with the same quality and runes as yours.
+
+33
+00:01:42.794 --> 00:01:46.506
+Keep for later usually means you're not a high enough level yet.
+
+34
+00:01:46.846 --> 00:01:50.728
+Put it in your stash often means it suits another of your characters.
+
+35
+00:01:51.068 --> 00:01:55.632
+Sell it, disenchant it, and salvage it mean you can let it go. If
+
+36
+00:01:55.652 --> 00:02:00.074
+a rare has strong stats, it tells you to check the price first.
+
+37
+00:02:00.414 --> 00:02:03.860
+And yellow text, marked read this first, is a line that
+
+38
+00:02:03.880 --> 00:02:07.327
+could hurt you, like a chance to bleed when you're hit.
+
+39
+00:02:08.417 --> 00:02:11.915
+The helper can only compare once it knows what you're wearing.
+
+40
+00:02:12.255 --> 00:02:15.589
+The quickest way is the Show my gear button. Point
+
+41
+00:02:15.609 --> 00:02:18.541
+at each thing you have on, and press Ctrl+C.
+
+42
+00:02:18.881 --> 00:02:21.699
+Later, when you change one piece, point at
+
+43
+00:02:21.719 --> 00:02:24.470
+the new one and hold Ctrl+C for a second.
+
+44
+00:02:24.810 --> 00:02:28.694
+It says remembered, and names the slot, so you know it worked.
+
+45
+00:02:29.034 --> 00:02:31.387
+Saved the wrong thing? Press Undo.
+
+46
+00:02:31.727 --> 00:02:35.290
+And What I remember lists every slot. A tick is
+
+47
+00:02:35.310 --> 00:02:38.949
+up to date. A question mark means show it again.
+
+48
+00:02:40.039 --> 00:02:43.966
+Every stat is worth points, and the points depend on your build.
+
+49
+00:02:44.306 --> 00:02:48.045
+For an ice bow Ranger, cold damage and projectile levels
+
+50
+00:02:48.065 --> 00:02:51.334
+score high. For a minion Witch, minion levels do.
+
+51
+00:02:51.674 --> 00:02:54.561
+Resistances are worth most when you're short of
+
+52
+00:02:54.581 --> 00:02:57.592
+them, and almost nothing past the 75 percent cap.
+
+53
+00:02:57.932 --> 00:03:01.234
+It also remembers your other characters in the same league,
+
+54
+00:03:01.254 --> 00:03:04.162
+so good finds are less likely to be sold by mistake.
+
+55
+00:03:04.502 --> 00:03:07.846
+But it's a guide, not a judge. It can't see your
+
+56
+00:03:07.866 --> 00:03:11.490
+passive tree, and it can't score every unusual line.
+
+57
+00:03:11.830 --> 00:03:16.417
+So always read the red and yellow lines before you sell anything valuable.
+
+58
+00:03:17.507 --> 00:03:21.388
+The helper is built to stay inside the game's published rules.
+
+59
+00:03:21.728 --> 00:03:25.379
+It never presses a key or clicks the mouse in the game for you.
+
+60
+00:03:25.719 --> 00:03:29.149
+It reads an item once, only after you press Ctrl+C
+
+61
+00:03:29.169 --> 00:03:32.185
+yourself, using the game's own copy feature.
+
+62
+00:03:32.525 --> 00:03:35.079
+It doesn't change the game or its files. It
+
+63
+00:03:35.099 --> 00:03:37.891
+only reads the game's log, to learn your level.
+
+64
+00:03:38.231 --> 00:03:41.471
+It's a fan-made tool. Grinding Gear Games hasn't
+
+65
+00:03:41.491 --> 00:03:44.934
+checked or approved it, so using it is your choice.
+
+66
+00:03:46.024 --> 00:03:50.815
+Now let's set it up. You'll need a Windows PC, and the game in English.
+
+67
+00:03:51.155 --> 00:03:54.839
+First, install Python. It's free, from python dot
+
+68
+00:03:54.859 --> 00:03:58.240
+org. Download the latest version, and run it.
+
+69
+00:03:58.580 --> 00:04:02.142
+Next, get the Gear Helper zip from whoever shared it
+
+70
+00:04:02.162 --> 00:04:05.518
+with you. Right-click it, and choose Extract All.
+
+71
+00:04:05.858 --> 00:04:08.444
+Put the folder somewhere it can stay, like
+
+72
+00:04:08.464 --> 00:04:11.608
+Documents. Keep the two folders inside it together.
+
+73
+00:04:11.948 --> 00:04:14.875
+In the game's graphics options, choose windowed
+
+74
+00:04:14.895 --> 00:04:17.258
+fullscreen, so the box can sit on top.
+
+75
+00:04:18.348 --> 00:04:21.481
+Open the gear-helper folder. Right-click
+
+76
+00:04:21.501 --> 00:04:24.713
+gear_helper.py, and open it with Notepad.
+
+77
+00:04:25.053 --> 00:04:28.918
+Press Ctrl+F, and search for: your characters.
+
+78
+00:04:29.258 --> 00:04:32.937
+There are four examples: a bow Ranger, a crossbow
+
+79
+00:04:32.957 --> 00:04:36.712
+Mercenary, a minion Witch, and a two-hand Warrior.
+
+80
+00:04:37.052 --> 00:04:39.650
+Change the name in quotes to your character's
+
+81
+00:04:39.670 --> 00:04:41.920
+exact name, and the league to your own.
+
+82
+00:04:42.260 --> 00:04:47.214
+Only change the words inside the quotes. Then save, and close Notepad.
+
+83
+00:04:47.554 --> 00:04:49.931
+If you play something else, don't worry. That's
+
+84
+00:04:49.951 --> 00:04:52.124
+where Claude comes in, and we'll get to it.
+
+85
+00:04:53.214 --> 00:04:59.118
+Right-click gear_helper.py, and choose Copy as path. Press the
+
+86
+00:04:59.138 --> 00:05:05.424
+Windows key and R, type pyw, a space, then paste, and press Enter.
+
+87
+00:05:05.764 --> 00:05:09.588
+The helper opens, and asks who you're playing. Click your character.
+
+88
+00:05:09.928 --> 00:05:14.196
+Start the game, press Show my gear, and go through what you're wearing.
+
+89
+00:05:14.536 --> 00:05:17.580
+Then point at anything in your stash, and press
+
+90
+00:05:17.600 --> 00:05:20.253
+Ctrl+C. That's it, you're up and running.
+
+91
+00:05:20.593 --> 00:05:23.663
+You can drag the box anywhere, and it stays where you put it.
+
+92
+00:05:24.753 --> 00:05:28.480
+At this point, the helper only opens when you open it.
+
+93
+00:05:28.820 --> 00:05:32.285
+On our PC, it opens by itself. A tiny starter
+
+94
+00:05:32.305 --> 00:05:36.313
+program runs when Windows starts, and waits quietly.
+
+95
+00:05:36.653 --> 00:05:39.274
+When you log into a character, it notices a new
+
+96
+00:05:39.294 --> 00:05:41.804
+line in the game's log, and opens the helper.
+
+97
+00:05:42.144 --> 00:05:44.583
+Copying the folder doesn't switch that on,
+
+98
+00:05:44.603 --> 00:05:47.101
+so here's how to set yours up the same way.
+
+99
+00:05:47.441 --> 00:05:51.425
+First, open the ask-jesse folder, right-click
+
+100
+00:05:51.445 --> 00:05:55.250
+open_with_game.py, and choose Copy as path.
+
+101
+00:05:55.590 --> 00:05:59.574
+Now press Windows and R, type shell:startup,
+
+102
+00:05:59.594 --> 00:06:03.487
+and press Enter. Your Startup folder opens.
+
+103
+00:06:03.827 --> 00:06:07.740
+Right-click an empty space, and choose New, then Shortcut.
+
+104
+00:06:08.080 --> 00:06:11.699
+Type pyw, a space, then paste that path.
+
+105
+00:06:11.719 --> 00:06:15.792
+Press Next, give it a name, and press Finish.
+
+106
+00:06:16.132 --> 00:06:20.293
+Restart your PC, log into a character, and the helper should appear.
+
+107
+00:06:20.633 --> 00:06:23.772
+To stop it, delete that shortcut, or turn it off
+
+108
+00:06:23.792 --> 00:06:26.800
+in Windows Settings, under Apps, then Startup.
+
+109
+00:06:27.890 --> 00:06:31.151
+The helper expects the game in Steam's usual folder.
+
+110
+00:06:31.171 --> 00:06:33.990
+If yours is somewhere else, it needs to know.
+
+111
+00:06:34.330 --> 00:06:39.164
+Find your game's folder, open logs, and look for Client.txt.
+
+112
+00:06:39.504 --> 00:06:43.586
+Copy that path into the line that starts GAME_LOG,
+
+113
+00:06:43.606 --> 00:06:47.278
+in both gear_helper.py and open_with_game.py.
+
+114
+00:06:47.618 --> 00:06:50.484
+Without it, comparing still works. But it
+
+115
+00:06:50.504 --> 00:06:53.370
+won't know your level, or open by itself.
+
+116
+00:06:54.460 --> 00:06:58.205
+The Gear Helper was built by asking Claude, in plain English.
+
+117
+00:06:58.225 --> 00:07:01.538
+So if you have Claude, you can change it the same way.
+
+118
+00:07:01.878 --> 00:07:04.383
+First, make a copy of the whole folder. If
+
+119
+00:07:04.403 --> 00:07:07.148
+anything goes wrong, you can go straight back.
+
+120
+00:07:07.488 --> 00:07:11.329
+In the Claude desktop app, open the Code tab, and choose the
+
+121
+00:07:11.349 --> 00:07:15.318
+Gear Helper folder. Claude can then read and change the files.
+
+122
+00:07:15.658 --> 00:07:18.703
+No desktop app? Attach gear_helper.py to a
+
+123
+00:07:18.723 --> 00:07:22.133
+normal chat, and ask for the changed file back.
+
+124
+00:07:22.473 --> 00:07:25.098
+Start by asking it to set up your characters.
+
+125
+00:07:25.438 --> 00:07:29.496
+Then have it fit your game: Steam or not, and where it's installed.
+
+126
+00:07:29.836 --> 00:07:31.941
+If you follow a build guide, give it the
+
+127
+00:07:31.961 --> 00:07:33.959
+link, and ask it to match the weights.
+
+128
+00:07:34.299 --> 00:07:37.010
+To give Claude an item, press Ctrl+C on it
+
+129
+00:07:37.030 --> 00:07:39.676
+in the game, then paste it into the chat.
+
+130
+00:07:40.766 --> 00:07:43.855
+You can ask for new features too. A bigger
+
+131
+00:07:43.875 --> 00:07:46.889
+box, a different voice, or a new verdict.
+
+132
+00:07:47.229 --> 00:07:50.495
+When a new patch changes an item's wording, paste the
+
+133
+00:07:50.515 --> 00:07:53.904
+item in, and ask Claude to teach the helper to read it.
+
+134
+00:07:54.244 --> 00:07:57.937
+Ask Claude to do a hostile audit. That means it hunts
+
+135
+00:07:57.957 --> 00:08:01.651
+for its own mistakes. Ours found six, and fixed them.
+
+136
+00:08:01.991 --> 00:08:06.269
+But don't ask it to play the game for you, by pressing keys, clicking
+
+137
+00:08:06.289 --> 00:08:10.691
+or selling. That can break the game's rules, and cost you your account.
+
+138
+00:08:11.031 --> 00:08:14.558
+And Claude makes mistakes too. Try each change on a
+
+139
+00:08:14.578 --> 00:08:18.313
+few items you already understand, before you trust it.
+
+140
+00:08:19.403 --> 00:08:22.937
+If it says I didn't catch that, the item's details
+
+141
+00:08:22.957 --> 00:08:26.704
+weren't showing. Point at it again, and press Ctrl+C.
+
+142
+00:08:27.044 --> 00:08:29.851
+If nothing appears, check the game is in windowed
+
+143
+00:08:29.871 --> 00:08:32.968
+fullscreen, and that the helper's button is on screen.
+
+144
+00:08:33.308 --> 00:08:36.527
+If the comparison looks wrong, open What I remember.
+
+145
+00:08:36.547 --> 00:08:40.016
+You've probably changed a piece since you last saved it.
+
+146
+00:08:40.356 --> 00:08:43.431
+And if it won't open after you've edited it, a quote
+
+147
+00:08:43.451 --> 00:08:46.765
+mark or comma is probably missing. Go back to your copy.
+
+148
+00:08:47.855 --> 00:08:52.057
+So, press Ctrl+C to compare. Hold it to remember.
+
+149
+00:08:52.397 --> 00:08:55.707
+Green is what you gain, and red is what you lose.
+
+150
+00:08:56.047 --> 00:08:59.256
+Set up your characters once, and let it open with the game.
+
+151
+00:08:59.596 --> 00:09:01.565
+And use Claude to make it your own.
+
+152
+00:09:01.905 --> 00:09:04.580
+Thanks for watching Frame by Frame Gaming.
+
+153
+00:09:04.600 --> 00:09:07.404
+If this helped, like, comment and subscribe.

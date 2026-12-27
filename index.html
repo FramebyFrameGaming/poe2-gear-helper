@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gear Helper for PoE2: wear it or sell it?</title>
+<meta name="description" content="A free, fan-made helper for Path of Exile 2. Press Ctrl+C on an item and it tells you whether to wear it, keep it or sell it.">
+<meta property="og:title" content="Gear Helper for PoE2">
+<meta property="og:description" content="Press Ctrl+C on an item and it tells you whether to wear it, keep it or sell it. Free, with a full video guide.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://framebyframegaming.github.io/poe2-gear-helper/">
+<meta property="og:image" content="https://framebyframegaming.github.io/poe2-gear-helper/poster.jpg">
+<meta property="og:image:alt" content="Gear Helper: wear it or sell it?">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="gear.ico">
+<style>
+:root{--ink:#070d14;--panel:#0f1a25;--line:#2b3f50;--text:#efe9dd;--soft:#b3c0ca;--ice:#a9dcf5;--ember:#ffa23a;--gain:#7be08a;--lose:#ff7b73;--warn:#f4c75a;
+--serif:"Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;--sans:"Segoe UI",system-ui,-apple-system,Roboto,sans-serif;--mono:Consolas,Menlo,monospace}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--ink);color:var(--text);font:18px/1.6 var(--sans)}
+img,video{max-width:100%;display:block;height:auto}
+a{color:var(--ice);text-underline-offset:3px}
+a:focus-visible,button:focus-visible,video:focus-visible,summary:focus-visible{outline:3px solid var(--ember);outline-offset:3px}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--serif);line-height:1.12;text-wrap:balance;margin:0}
+h2{font-size:clamp(1.9rem,4vw,2.7rem);margin-bottom:.5em}
+h3{font-size:1.35rem}
+p{margin:0 0 1em;max-width:62ch}
+section{padding:clamp(56px,8vw,96px) 0}
+.soft{color:var(--soft)}
+
+/* every button on the page shares this one style */
+.btn,nav a{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:8px 14px;font:700 1.15rem/1.25 var(--sans);text-align:center;text-decoration:none;color:#1a0f02;background:var(--ember);border:2px solid var(--ember);border-radius:6px;cursor:pointer}
+.btn{width:270px;max-width:100%}
+.btn:hover,nav a:hover{background:#ffb869;border-color:#ffb869}
+.btn:active,nav a:active{background:#e0851c;border-color:#e0851c}
+.btn:focus-visible,nav a:focus-visible{outline-color:var(--text)}
+
+header{position:relative;background:var(--ink) url(hero.jpg) 70% 20%/cover}
+header:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,13,20,.94),rgba(7,13,20,.72) 55%,rgba(7,13,20,.4)),linear-gradient(0deg,var(--ink),transparent 30%)}
+header .wrap{position:relative}
+nav{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px;padding:22px 0}
+nav strong{font-family:var(--serif);font-size:1.6rem;grid-column:1/-1;margin-bottom:4px}
+.hero>*,.answers>*,.two>*{min-width:0}
+.hero{display:grid;grid-template-columns:1fr minmax(0,500px);gap:48px;align-items:center;padding:clamp(28px,6vw,72px) 0 clamp(56px,8vw,96px)}
+h1{font-size:clamp(2.9rem,7vw,5rem);margin-bottom:.32em}
+h1 span{color:var(--ember)}
+.hero p{font-size:1.2rem;max-width:34ch}
+.cta{display:flex;flex-wrap:wrap;gap:14px;margin:26px 0 16px}
+.shot{border:1px solid #55606b;box-shadow:0 18px 60px rgba(0,0,0,.75)}
+
+video{width:100%;aspect-ratio:16/9;background:#000;border:1px solid var(--line)}
+.under{font-size:.95rem;margin-top:14px}
+
+.answers{display:grid;grid-template-columns:1fr minmax(0,460px);gap:52px;align-items:start}
+dl{margin:0}
+dl div{padding:16px 0;border-top:1px solid var(--line)}
+dl div:last-child{border-bottom:1px solid var(--line)}
+dt{font-weight:700;letter-spacing:.02em}
+dd{margin:2px 0 0;color:var(--soft)}
+.g{color:var(--gain)}.r{color:var(--lose)}.y{color:var(--warn)}.i{color:var(--ice)}
+.stack{display:grid;gap:22px}
+figure{margin:0}
+figcaption{font-size:.95rem;color:var(--soft);margin-top:8px}
+
+.get{background:var(--panel);border-block:1px solid var(--line)}
+ol.steps{list-style:none;margin:0;padding:0;counter-reset:s}
+ol.steps>li{counter-increment:s;display:grid;grid-template-columns:64px 1fr;padding:34px 0;border-top:1px solid var(--line)}
+ol.steps>li:before{content:counter(s);font:700 2.6rem/1 var(--serif);color:var(--ember)}
+ol.steps>li>div{min-width:0}
+ol.steps h3{margin-bottom:.6em}
+ol.steps ol{margin:0 0 1.2em;padding-left:1.3em}
+ol.steps ol li{margin-bottom:.45em;max-width:64ch}
+kbd,code{font-family:var(--mono);font-size:.92em;background:#050a10;border:1px solid var(--line);border-radius:4px;padding:1px 7px;overflow-wrap:anywhere}
+.check{font-size:.95rem;color:var(--soft)}
+.check code{display:inline-block;margin-top:4px}
+
+.two{display:grid;grid-template-columns:1fr 1fr;gap:26px 60px}
+.two ul{margin:12px 0 0;padding-left:1.2em}
+.two li{margin-bottom:.5em}
+.gap{margin-top:10px}
+.claude{margin-top:44px;padding-top:34px;border-top:1px solid var(--line)}
+blockquote{margin:0 0 1.2em;padding:16px 20px;max-width:66ch;background:var(--panel);border:1px solid var(--line);border-radius:4px}
+details{margin-bottom:10px;max-width:680px}
+summary{cursor:pointer;padding:12px 18px;font:700 1.15rem/1.25 var(--sans);color:#1a0f02;background:var(--ember);border:2px solid var(--ember);border-radius:6px}
+summary:hover{background:#ffb869;border-color:#ffb869}
+summary:active{background:#e0851c;border-color:#e0851c}
+summary:focus-visible{outline-color:var(--text)}
+details p{margin:12px 0 20px;padding:0 18px}
+footer{border-top:1px solid var(--line);padding:40px 0 60px;font-size:.95rem;color:var(--soft)}
+@media (max-width:1100px){nav{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (max-width:860px){.hero,.answers,.two{grid-template-columns:minmax(0,1fr)}.hero .shot{max-width:min(500px,100%)}}
+@media (max-width:480px){body{font-size:17px}nav{grid-template-columns:repeat(2,minmax(0,1fr))}ol.steps>li{grid-template-columns:46px 1fr}ol.steps>li:before{font-size:2rem}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <nav aria-label="Main"><strong>Gear Helper for PoE2</strong><a href="#video">Video</a><a href="#answers">What it does</a><a href="#get">Get it</a><a href="#use">Use it</a><a href="#safe">Is it safe?</a><a href="#help">Help</a><a href="https://www.youtube.com/@FramebyFrameGaming" rel="noopener">YouTube</a></nav>
+  <div class="hero">
+   <div>
+    <h1>Wear it<br>or <span>sell it?</span></h1>
+    <p>Point at an item in Path of Exile 2 and press <kbd>Ctrl</kbd>+<kbd>C</kbd>. The Gear Helper compares it with what you're wearing and tells you what to do with it.</p>
+    <div class="cta"><a class="btn" href="#get">Get the Gear Helper</a><a class="btn" href="#video">Watch the guide</a></div>
+    <p class="soft" style="font-size:1rem">Free and fan-made, for Windows PCs.</p>
+   </div>
+   <img class="shot" src="wear.png" width="700" height="659" alt="The Gear Helper's box. It says Wear it, 266% upgrade, then lists what you'd gain in green, what you'd lose in red, and your resistances after the swap.">
+  </div>
+ </div>
+</header>
+
+<main>
+<section id="video">
+ <div class="wrap">
+  <h2>Watch the guide</h2>
+  <p class="soft">Nine minutes on what it does, how to read it, and how to set it up on your own PC.</p>
+  <video controls preload="none" poster="poster.jpg" width="1280" height="720">
+   <source src="gear-helper-guide.mp4" type="video/mp4">
+   <track kind="captions" src="captions.vtt" srclang="en" label="English">
+   Your browser can't play this video. <a href="gear-helper-guide.mp4">Download it instead</a>.
+  </video>
+  <p class="under soft">The narration is an AI voice, and the background paintings are AI art.</p>
+ <p style="margin-top:22px"><a class="btn" href="https://www.youtube.com/@FramebyFrameGaming" rel="noopener">Visit our YouTube channel</a></p>
+</div>
+</section>
+
+<section id="answers" style="padding-top:0">
+ <div class="wrap answers">
+  <div>
+   <h2>What it tells you</h2>
+   <p>It scores each item for your character's build, then gives you a plain answer, on screen and out loud.</p>
+   <dl>
+    <div><dt class="g">WEAR IT</dt><dd>It's a clear upgrade.</dd></div>
+    <div><dt class="y">PROBABLY BETTER</dt><dd>It scores higher, but there's something to read first.</dd></div>
+    <div><dt class="y">WORTH UPGRADING</dt><dd>It's behind now, but it would win with the same quality and runes as yours.</dd></div>
+    <div><dt class="y">ABOUT THE SAME</dt><dd>There's little between them, so it's up to you.</dd></div>
+    <div><dt class="i">KEEP FOR LATER</dt><dd>You can't use it yet, usually because your level's too low.</dd></div>
+    <div><dt class="i">PUT IT IN YOUR STASH</dt><dd>It often suits another of your characters.</dd></div>
+    <div><dt>SELL, DISENCHANT OR SALVAGE</dt><dd>You can let it go. It tells you to check the price first if a rare has strong stats.</dd></div>
+    <div><dt class="i">KEEP IT</dt><dd>It isn't gear, so stash it instead of selling it.</dd></div>
+   </dl>
+   <p class="soft" style="margin-top:18px">If a line in the box starts with <strong class="y">Read this first</strong>, read it before you decide. One of the item's stats could hurt you.</p>
+  </div>
+  <div class="stack">
+   <figure><img class="shot" src="stash.png" width="700" height="535" loading="lazy" alt="A box that says Put it in your stash, 68% worse, with the resistances you'd lose in red."><figcaption>Green is what you'd gain. Red is what you'd lose.</figcaption></figure>
+   <figure><img class="shot" src="upgrade.png" width="700" height="457" loading="lazy" alt="A box that says Worth upgrading, explaining that the bow would win with the same quality and runes."><figcaption>It spots a weapon that's worth improving.</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section id="get" class="get">
+ <div class="wrap">
+  <h2>Get it running</h2>
+  <p class="soft">You need a Windows PC, and the game set to English and to Windowed Fullscreen.</p>
+  <ol class="steps">
+   <li><div>
+    <h3>Get Python first</h3>
+    <p>The Gear Helper won't run without Python. It's free. Only download it from its own official site:</p>
+    <p><a class="btn" href="https://www.python.org/downloads/" rel="noopener">Go to python.org</a></p>
+    <ol>
+     <li>Click the big download button for Windows, open the file and click Install.</li>
+     <li>Press <kbd>Windows</kbd>+<kbd>R</kbd>, type <code>py</code> and press Enter. The first time, it may fetch Python for you, so let it finish.</li>
+     <li>A black window with <code>&gt;&gt;&gt;</code> in it means Python is ready. Close it.</li>
+    </ol>
+   </div></li>
+   <li><div>
+    <h3>Download the Gear Helper</h3>
+    <p><a class="btn" href="PoE2-Gear-Helper.zip" download>Download the zip (28 KB)</a></p>
+    <ol>
+     <li>Open your Downloads folder, right-click the zip and choose Extract All.</li>
+     <li>Choose somewhere it can stay, like Documents, and click Extract.</li>
+     <li>Find the new <code>PoE2 Gear Helper</code> folder and use that, not the zip. In it are a READ ME and two folders. <code>gear-helper</code> is the tool. <code>ask-jesse</code> holds its voice and the small starter that can open it with your game. Keep them together, or it won't talk.</li>
+    </ol>
+    <details><summary>Check your download</summary>
+     <p class="check">This shows that your copy arrived complete and matches the one on this page. Its SHA-256 fingerprint is below. To see yours, open PowerShell in your Downloads folder and run <code>Get-FileHash PoE2-Gear-Helper.zip</code>. If they don't match, delete the file and download it again from here.<br><code>F3A48F4D4DB800D6C05CF06BEA5C9070673475FE0EC3AE466EB9153B27A2CC20</code></p></details>
+   </div></li>
+   <li><div>
+    <h3>Add your characters</h3>
+    <ol>
+     <li>Open the <code>gear-helper</code> folder, right-click <code>gear_helper.py</code> and open it with Notepad. Windows often hides the end of file names, so you may just see <code>gear_helper</code>.</li>
+     <li>Press <kbd>Ctrl</kbd>+<kbd>F</kbd> and search for <code>YOUR CHARACTERS</code>.</li>
+     <li>Change the example names and leagues to your own. Type each character's name exactly as it is in the game, and only change the words inside the quotes.</li>
+     <li>Delete any examples you don't need, from the line with the name down to its closing <code>},</code>. Then save.</li>
+    </ol>
+    <p class="soft">There are four examples: a bow Ranger, a crossbow Mercenary, a minion Witch and a two-hand Warrior. For anything else, <a href="#claude">ask Claude to set it up</a>.</p>
+   </div></li>
+   <li><div>
+    <h3>Start it</h3>
+    <ol>
+     <li>Right-click <code>gear_helper.py</code> and choose Copy as path.</li>
+     <li>Press <kbd>Windows</kbd>+<kbd>R</kbd>, type <code>pyw</code> and a space, paste the path and press Enter.</li>
+     <li>Click your character, start the game, click <strong>Show my gear</strong>, and press <kbd>Ctrl</kbd>+<kbd>C</kbd> on each thing you're wearing.</li>
+    </ol>
+   </div></li>
+   <li><div>
+    <h3>Make it open with the game, if you like</h3>
+    <ol>
+     <li>In the folder you extracted, open the <code>ask-jesse</code> folder. It came with the Gear Helper.</li>
+     <li>Right-click <code>open_with_game.py</code> (you may just see <code>open_with_game</code>) and choose Copy as path.</li>
+     <li>Press <kbd>Windows</kbd>+<kbd>R</kbd>, type <code>shell:startup</code> and press Enter.</li>
+     <li>Right-click an empty space and choose New, then Shortcut. Type <code>pyw</code> and a space, paste the path, click Next, name it and click Finish.</li>
+     <li>Restart your PC. The helper opens when you log into a character. To stop it, delete that shortcut.</li>
+    </ol>
+   </div></li>
+  </ol>
+ </div>
+</section>
+
+<section id="use">
+ <div class="wrap">
+  <h2>Use it every day</h2>
+  <div class="two">
+   <div><h3>Compare an item</h3><p class="gap">Point at it in the game and press <kbd>Ctrl</kbd>+<kbd>C</kbd> quickly.</p></div>
+   <div><h3>Save what you're wearing</h3><p class="gap">When you put something new on, point at it and hold <kbd>Ctrl</kbd>+<kbd>C</kbd> for a second. If you don't, it keeps comparing with your old gear.</p></div>
+   <div><h3>Undo a mistake</h3><p class="gap">Click the Gear Helper button on your screen, then <strong>Undo last save</strong>.</p></div>
+   <div><h3>Change character or turn off the voice</h3><p class="gap">Click the Gear Helper button. You can close the helper there too.</p></div>
+  </div>
+  <div id="claude" class="claude">
+   <h3>Change it with Claude</h3>
+   <p class="gap">Make a copy of the folder first. Then attach <code>gear_helper.py</code> to a chat with Claude, or open the folder in the Claude desktop app's Code tab. Paste this in, and swap the words in brackets for your own:</p>
+   <blockquote id="ask">Read gear_helper.py. My characters are [name], a [class] playing [build], level [number], in [league]. Set them up, and choose sensible stat weights. Explain what you picked.</blockquote>
+   <p><button type="button" class="btn" id="copy">Copy the request</button> <span id="copied" role="status"></span></p>
+   <p class="soft">Don't ask for anything that presses keys or clicks in the game. That can break its rules and cost you your account.</p>
+  </div>
+ </div>
+</section>
+
+<section id="safe" style="padding-top:0">
+ <div class="wrap">
+  <h2>Is it safe?</h2>
+  <div class="two">
+   <div><h3>What it does</h3><ul>
+    <li>Reads an item once, after you press <kbd>Ctrl</kbd>+<kbd>C</kbd> yourself with the game in front.</li>
+    <li>Reads the game's own log file to learn your character's level.</li>
+    <li>Keeps your gear list in a file on your own PC. Nothing is sent over the internet.</li>
+    <li>Reads its advice out loud, using a small PowerShell script and Windows' own voice.</li></ul></div>
+   <div><h3>What it never does</h3><ul>
+    <li>Press keys, click or sell anything in the game for you.</li>
+    <li>Change the game or its files.</li>
+    <li>Ask for your account or password.</li></ul></div>
+  </div>
+  <p style="margin-top:28px">The programs in the zip are plain text, so you can open them in Notepad and read every line before you run them. Grinding Gear Games hasn't checked or approved this tool, so using it is your choice.</p>
+ </div>
+</section>
+
+<section id="help" style="padding-top:0">
+ <div class="wrap">
+  <h2>If something goes wrong</h2>
+  <details><summary>Windows can't find "py"</summary><p>Restart your PC and try again. If it still can't, install Python again from python.org.</p></details>
+  <details><summary>It says "I didn't catch that"</summary><p>The item's details weren't showing. Point at the item again, then press Ctrl+C.</p></details>
+  <details><summary>Nothing appears in the game</summary><p>Set the game to Windowed Fullscreen in its graphics options, and check that the Gear Helper button is on your screen.</p></details>
+  <details><summary>My game isn't from Steam</summary><p>Comparing still works. To let it know your level and open by itself, find Client.txt in the game's logs folder, and put its path in the line that starts GAME_LOG in both gear_helper.py and open_with_game.py. The game's own installer usually puts it here:<br><code>C:\Program Files (x86)\Grinding Gear Games\Path of Exile 2\logs\Client.txt</code></p></details>
+  <details><summary>It won't open after I edited it</summary><p>A quote mark or comma is probably missing. Extract the zip again and start from the fresh copy.</p></details>
+  <details><summary>The advice looks wrong</summary><p>Click the Gear Helper button, open "What I remember" and check it knows what you're wearing now. It's a guide, not a judge: it can't see your passive tree, so read the red and yellow lines before you sell anything valuable.</p></details>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <p>Made by <a href="https://www.youtube.com/@FramebyFrameGaming" rel="noopener">Frame by Frame Gaming</a>, with help from Claude.</p>
+  <p>This product isn't affiliated with or endorsed by Grinding Gear Games in any way. Path of Exile 2 is made by Grinding Gear Games.</p>
+ </div>
+</footer>
+<script>
+document.getElementById('copy').onclick = async () => {
+  const ask = document.getElementById('ask');
+  getSelection().selectAllChildren(ask);
+  let copied = document.execCommand('copy');   // works where the newer way below is blocked
+  if (!copied) {
+    try { await navigator.clipboard.writeText(ask.textContent); copied = true; } catch {}
+  }
+  document.getElementById('copied').textContent = copied ? 'Copied' : 'Press Ctrl+C to copy it';
+};
+</script>
+</body>
+</html>
